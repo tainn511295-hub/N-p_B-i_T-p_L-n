@@ -647,10 +647,38 @@
         ""
       ],
       "metadata": {
-        "id": "ckUX9DhodQzb"
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ckUX9DhodQzb",
+        "outputId": "084e6570-5c56-4be6-d0e6-347b1ba4bee7"
       },
       "execution_count": null,
-      "outputs": []
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "\n",
+            "==================================================\n",
+            "ỨNG DỤNG ĐỒ THỊ - MENU CHÍNH\n",
+            "1. Nhập đồ thị (tạo mẫu / nhập tay)\n",
+            "2. Vẽ và lưu hình đồ thị\n",
+            "3. Hiển thị các biểu diễn (ma trận kề, danh sách kề, danh sách cạnh)\n",
+            "4. Duyệt BFS & DFS từ một đỉnh\n",
+            "5. Kiểm tra đồ thị hai phía\n",
+            "6. Đường đi ngắn nhất (Dijkstra / Bellman-Ford)\n",
+            "7. NÂNG CAO:\n",
+            "   7.1 Fleury (Euler)\n",
+            "   7.2 Hierholzer (Euler)\n",
+            "   7.3 Prim (MST)\n",
+            "   7.4 Kruskal (MST)\n",
+            "   7.5 Ford-Fulkerson (Max Flow)\n",
+            "8. Bài toán thực tế (Tìm đường ngắn nhất trên bản đồ giao thông)\n",
+            "0. Thoát\n"
+          ]
+        }
+      ]
     }
   ],
   "metadata": {
